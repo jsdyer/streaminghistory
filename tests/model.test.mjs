@@ -28,3 +28,23 @@ test('comparison groups by service, including repeated events in a year',()=>{
  assert.equal(chronology(list).at(-1).date,'2035-02')
  assert.equal(list.at(-1).date,'2035-01')
 })
+import {bounds,launchGaps} from '../web/model.mjs'
+const {pairs}=JSON.parse(readFileSync('web/data/settings.json'))
+test('early Internet and Canadian recording history remain discoverable',()=>{
+ assert.equal(chronology(rows)[0].date,'1992-03')
+ assert.equal(filter(rows,'concert australia')[0].id,'mbone-concert')
+ assert.equal(filter(rows,'puretracks','Canada')[0].date,'2003-10')
+ assert.deepEqual(filter(rows,'ZIK','Canada').map(r=>r.id),['archambaultzik','zik-launch','zik-notice'])
+ for(const row of rows)assert.ok(bounds(row.date)[0]<=bounds(row.date)[1])
+})
+test('date ranges preserve uncertainty and use calendar days across leap years',()=>{
+ const result=launchGaps(rows,pairs)
+ assert.equal(result.length,pairs.length)
+ assert.equal(bounds('2024-02')[1]-bounds('2024-02')[0],28)
+ assert.equal(bounds('2023')[1]-bounds('2023')[0],364)
+ assert.throws(()=>bounds('2024-02-30'))
+ assert.deepEqual(result.filter(r=>r.us.id==='spotify-us').map(r=>[r.min,r.max]),[[1157,1187]])
+ assert.deepEqual(result.filter(r=>r.us.id==='itunes-us').map(r=>[r.min,r.max]),[[584,584]])
+ assert.throws(()=>launchGaps(rows,[{...pairs[0],us:'missing'}]))
+ assert.throws(()=>launchGaps(rows,[{label:'test',us:'play-free-us',canada:'play-canada'}]))
+})

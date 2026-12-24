@@ -1,5 +1,209 @@
 [
   {
+    "id": "mbone-audio",
+    "service": "MBone",
+    "date": "1992-03",
+    "market": "Internet",
+    "kind": "Online audio",
+    "title": "An Internet broadcast for 40 listeners",
+    "detail": "A San Diego engineering meeting sent audio to 40 people around the world. The Internet Engineering Task Force records this experiment in the glossary entry for MBone, the multicast network that would soon carry live music.",
+    "sources": [
+      "https://datatracker.ietf.org/doc/rfc1983/"
+    ]
+  },
+  {
+    "id": "mbone-concert",
+    "service": "MBone",
+    "date": "1993-06-24",
+    "market": "Internet",
+    "kind": "Live music",
+    "title": "A patio concert reaches Australia",
+    "detail": "The band Severe Tire Damage played outside Xerox PARC in California. People watching and listening over the Internet Multicast Backbone could follow the show from as far away as Australia.",
+    "sources": [
+      "https://www.std.org/text/live.html"
+    ]
+  },
+  {
+    "id": "mbone-stones",
+    "service": "MBone",
+    "date": "1994-11-18",
+    "market": "Internet",
+    "kind": "Live music",
+    "title": "An unscheduled opening act for the Stones",
+    "detail": "Before the Rolling Stones webcast from Dallas, Severe Tire Damage played a 20-minute set on the same network. The band calls it an opening slot. The two acts were in different places.",
+    "sources": [
+      "https://www.std.org/text/live.html"
+    ]
+  },
+  {
+    "id": "realaudio",
+    "service": "RealNetworks",
+    "date": "1995-07",
+    "market": "Internet",
+    "kind": "Player",
+    "title": "RealAudio 1.0 goes commercial",
+    "detail": "RealNetworks dates the commercial release of its first RealAudio player to July. A free player and, later, a paid upgrade gave listeners two ways to play streamed audio.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000109581101502233/v72562e10-q.txt"
+    ]
+  },
+  {
+    "id": "mp3-name",
+    "service": "MP3",
+    "date": "1995-07-14",
+    "market": "Internet",
+    "kind": "Format",
+    "title": "The .mp3 extension wins an email vote",
+    "detail": "An internal poll at Fraunhofer IIS settled the file extension for MPEG-1 Audio Layer III. Smaller audio files made it easier to move music over slow connections. The encoding research had started years earlier.",
+    "sources": [
+      "https://www.iis.fraunhofer.de/en/magazin/panorama/2025/30-years-of-mp3.html"
+    ]
+  },
+  {
+    "id": "realplayer-plus",
+    "service": "RealNetworks",
+    "date": "1996-08",
+    "market": "Internet",
+    "kind": "Player",
+    "title": "RealPlayer gets a paid edition",
+    "detail": "RealNetworks started selling RealPlayer Plus. Listeners could still download the basic software free. A paid player and a paid music catalogue were different purchases.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000109581101502233/v72562e10-q.txt"
+    ]
+  },
+  {
+    "id": "radio-1997",
+    "service": "Canadian Internet radio",
+    "date": "1997",
+    "market": "Canada",
+    "kind": "Audience",
+    "title": "An early count of online radio listening",
+    "detail": "The fall survey recorded 8,000 hours of Internet radio listening. Its share rounded to 0.0% in the CRTC table. That tiny percentage still represented real listening time.",
+    "sources": [
+      "https://crtc.gc.ca/eng/archive/2003/pb2003-2.htm"
+    ]
+  },
+  {
+    "id": "realjukebox",
+    "service": "RealNetworks",
+    "date": "1999-09",
+    "market": "Internet",
+    "kind": "Player",
+    "title": "RealJukebox organizes music on the PC",
+    "detail": "After a May beta, RealNetworks released the commercial editions of RealJukebox and RealJukebox Plus. The streaming software company was now also helping people manage a personal music collection.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000109581101502233/v72562e10-q.txt"
+    ]
+  },
+  {
+    "id": "quicktime-concerts",
+    "service": "QuickTime",
+    "date": "2000-10-10",
+    "market": "Internet",
+    "kind": "Live music",
+    "title": "RollingStone.com picks QuickTime",
+    "detail": "Apple announced that RollingStone.com would stream a concert series exclusively in QuickTime. Apple also reported distributing more than 100 million copies of QuickTime 4 for Mac and Windows.",
+    "sources": [
+      "https://www.apple.com/newsroom/2000/10/10Apples-QuickTime-4-Surpasses-100-Million-Mark/"
+    ]
+  },
+  {
+    "id": "radio-2001",
+    "service": "Canadian Internet radio",
+    "date": "2001",
+    "market": "Canada",
+    "kind": "Audience",
+    "title": "Online radio reaches a tenth of a percent",
+    "detail": "The fall survey counted 634,000 hours of radio listening online in Canada. That was 0.1% of all radio listening, up from 8,000 online hours in the 1997 survey.",
+    "sources": [
+      "https://crtc.gc.ca/eng/archive/2003/pb2003-2.htm"
+    ]
+  },
+  {
+    "id": "itunes-radio",
+    "service": "iTunes",
+    "date": "2001-01-09",
+    "market": "Internet",
+    "kind": "Player",
+    "title": "iTunes starts with Internet radio and CDs",
+    "detail": "The original Mac jukebox played hundreds of Internet radio stations. Listeners could also copy music from CDs, organize MP3 files into playlists and burn their own discs. The download store came later.",
+    "sources": [
+      "https://www.apple.com/newsroom/2001/01/09Apple-Introduces-iTunes-Worlds-Best-and-Easiest-To-Use-Jukebox-Software/"
+    ]
+  },
+  {
+    "id": "napster-network",
+    "service": "Napster",
+    "date": "2001-02-12",
+    "market": "United States",
+    "kind": "File sharing",
+    "title": "Napster users swap MP3 files",
+    "detail": "A US appeals court described how Napster indexed music on computers belonging to its users. A search led to a file transfer between two people. The later commercial subscription used the same name.",
+    "sources": [
+      "https://cdn.ca9.uscourts.gov/datastore/opinions/2001/02/12/0016401.pdf#page=3"
+    ]
+  },
+  {
+    "id": "ipod-announced",
+    "service": "iTunes",
+    "date": "2001-10-23",
+    "market": "United States",
+    "kind": "Player",
+    "title": "A pocket player syncs with iTunes",
+    "detail": "Apple announced an iPod with a 5 GB drive and room for about 1,000 songs. A FireWire connection let a Mac update the portable collection from iTunes.",
+    "sources": [
+      "https://www.apple.com/newsroom/2001/10/23Apple-Presents-iPod/"
+    ]
+  },
+  {
+    "id": "rhapsody-start",
+    "service": "Rhapsody",
+    "date": "2001-12-04",
+    "market": "Internet",
+    "kind": "Launch",
+    "title": "Listen.com sells on-demand streams",
+    "detail": "Listen.com launched a monthly music subscription offering radio streams and individual songs on demand. Its earlier business had been a directory of downloadable music.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000089102003002322/v93001a1e8vkza.htm"
+    ]
+  },
+  {
+    "id": "rhapsody-cds",
+    "service": "Rhapsody",
+    "date": "2002-10-28",
+    "market": "Internet",
+    "kind": "Feature",
+    "title": "A streaming service lets you burn a CD",
+    "detail": "Listen.com added the option to write songs to a compact disc for a fee per track. The monthly subscription covered streaming separately.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000089102003002322/v93001a1e8vkza.htm"
+    ]
+  },
+  {
+    "id": "itunes-us",
+    "service": "iTunes Store",
+    "date": "2003-04-28",
+    "market": "United States",
+    "kind": "Download store",
+    "title": "Apple opens its music store on the Mac",
+    "detail": "The US iTunes Music Store started with more than 200,000 songs. A listener could sample 30 seconds before buying a song for US$0.99.",
+    "sources": [
+      "https://www.apple.com/newsroom/2003/04/28Apple-Launches-the-iTunes-Music-Store/"
+    ]
+  },
+  {
+    "id": "rhapsody-sale",
+    "service": "Rhapsody",
+    "date": "2003-08-05",
+    "market": "Corporate",
+    "kind": "Acquisition",
+    "title": "RealNetworks buys Listen.com",
+    "detail": "When the deal closed, RealNetworks reported that Rhapsody had delivered over 12.4 million on-demand songs to subscribers in July. The figure counts song deliveries. A subscriber could listen many times.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1046327/000089102003002194/v92533exv99w1.htm"
+    ]
+  },
+  {
     "id": "napster-us",
     "service": "Napster",
     "date": "2003-10",
@@ -9,6 +213,43 @@
     "detail": "Napster relaunched as a commercial music service. This date covers the paid service. The original file-sharing network came earlier.",
     "sources": [
       "https://www.sec.gov/Archives/edgar/data/1122787/000119312505023637/d10q.htm"
+    ]
+  },
+  {
+    "id": "puretracks",
+    "service": "Puretracks",
+    "date": "2003-10",
+    "market": "Canada",
+    "kind": "Download store",
+    "title": "Canadian labels sell downloads on Puretracks",
+    "detail": "Puretracks offered permanent downloads from major labels and Canadian independents. Canadian customers could buy digital songs more than a year before the local iTunes Store opened.",
+    "sources": [
+      "https://decisions.cb-cda.gc.ca/cb-cda/decisions/en/366598/1/document.do#page=3"
+    ]
+  },
+  {
+    "id": "itunes-windows",
+    "service": "iTunes Store",
+    "date": "2003-10-16",
+    "market": "United States",
+    "kind": "Download store",
+    "title": "The store reaches Windows PCs",
+    "detail": "Apple released iTunes for Windows, extending its American store beyond the Mac. Windows users could buy songs and synchronize their iPods in the same application.",
+    "sources": [
+      "https://www.apple.com/newsroom/2003/10/16Apple-Launches-iTunes-for-Windows/"
+    ]
+  },
+  {
+    "id": "archambaultzik",
+    "service": "Archambault / ZIK",
+    "date": "2004-01",
+    "market": "Canada",
+    "kind": "Download store",
+    "title": "Québec gets a store for francophone music",
+    "detail": "Archambault opened Archambaultzik with a focus on French-language and Québec recordings. The group went on to launch a streaming subscription in 2012.",
+    "sources": [
+      "https://decisions.cb-cda.gc.ca/cb-cda/decisions/en/366598/1/document.do#page=3",
+      "https://www.quebecor.com/fr/-/zik-cessation-des-activites-107934"
     ]
   },
   {
@@ -34,6 +275,18 @@
     "detail": "The Canadian iTunes Music Store sold individual downloads at C$0.99. A decade later Apple would sell access to a whole catalogue.",
     "sources": [
       "https://www.apple.com/ca/newsroom/2004/12/02Apple-Launches-iTunes-Music-Store-in-Canada/"
+    ]
+  },
+  {
+    "id": "itunes-plus",
+    "service": "iTunes Store",
+    "date": "2007-05-30",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "iTunes Plus removes copy restrictions",
+    "detail": "Apple started offering EMI songs in 256 kbps AAC files without digital rights management. Buyers could use compatible players beyond Apple’s hardware.",
+    "sources": [
+      "https://www.apple.com/newsroom/2007/05/30Apple-Launches-iTunes-Plus/"
     ]
   },
   {
@@ -100,6 +353,19 @@
     ]
   },
   {
+    "id": "zik-launch",
+    "service": "Archambault / ZIK",
+    "date": "2012-04",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "ZIK puts French-language music on demand",
+    "detail": "Archambault launched its ZIK streaming service. Québecor reported more than 12 million tracks, including 1.2 million French-language titles.",
+    "sources": [
+      "https://www.quebecor.com/en/-/quebecor-inc-annonce-ses-resultats-consolides-pour-le-premier-trimestre-2012-126242",
+      "https://www.quebecor.com/fr/-/zik-cessation-des-activites-107934"
+    ]
+  },
+  {
     "id": "deezer-canada",
     "service": "Deezer",
     "date": "2012-04-25",
@@ -157,6 +423,18 @@
     "detail": "Google paired a subscription library of 25 million tracks with storage for up to 20,000 uploads from a listener’s own collection.",
     "sources": [
       "https://canada.googleblog.com/2014/05/music-to-our-ears-google-play-music.html"
+    ]
+  },
+  {
+    "id": "prime-us",
+    "service": "Amazon Music",
+    "date": "2014-06-12",
+    "market": "United States",
+    "kind": "Launch",
+    "title": "Prime members get music in the US",
+    "detail": "US Prime members could stream over a million songs without ads as part of their existing membership. Canada got this benefit more than three years later.",
+    "sources": [
+      "https://press.aboutamazon.com/2014/6/prime-music-rocks-first-week-prime-members-stream-tens-of-millions-of-songs-for-free"
     ]
   },
   {
@@ -223,6 +501,18 @@
     ]
   },
   {
+    "id": "zik-notice",
+    "service": "Archambault / ZIK",
+    "date": "2015-08-21",
+    "market": "Canada",
+    "kind": "Closure notice",
+    "title": "Québecor announces the end of ZIK",
+    "detail": "Québecor announced it was closing the music service amid consolidation in streaming. This is the date of the public notice. It does not establish when the last song played.",
+    "sources": [
+      "https://www.quebecor.com/fr/-/zik-cessation-des-activites-107934"
+    ]
+  },
+  {
     "id": "videotron-launch",
     "service": "Videotron",
     "date": "2015-08-27",
@@ -262,6 +552,18 @@
     ]
   },
   {
+    "id": "spotify-year",
+    "service": "Spotify",
+    "date": "2015-12",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "A year of listening in review",
+    "detail": "Year in Music gave people a look back at what they had played. It grew into the annual listening recap called Wrapped.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/"
+    ]
+  },
+  {
     "id": "play-free-ca",
     "service": "Google Play Music",
     "date": "2015-12-02",
@@ -272,18 +574,6 @@
     "sources": [
       "https://blog.google/intl/en-ca/products/android-chrome-more/music-for-everything-you-do-need-some/",
       "https://globalnews.ca/news/2376343/google-to-retire-music-streaming-service-songza-as-of-jan-31/"
-    ]
-  },
-  {
-    "id": "spotify-year",
-    "service": "Spotify",
-    "date": "2015-12",
-    "market": "Multiple markets",
-    "kind": "Feature",
-    "title": "A year of listening in review",
-    "detail": "Year in Music gave people a look back at what they had played. It grew into the annual listening recap called Wrapped.",
-    "sources": [
-      "https://newsroom.spotify.com/spotify-timeline/"
     ]
   },
   {

@@ -45,10 +45,19 @@
 </header>
 <section id="explore" aria-label="Browse milestones">
 <div class="filters"><label>Search the timeline<input id="q" type="search" autocomplete="off" placeholder="Try playlists or Rdio"></label><label>Scope<select id="market"></select></label><label>Milestone<select id="kind"></select></label><button id="reset">Reset</button></div>
-<div class="quick"><button data-open="spotify-canada">Spotify in Canada</button><button data-open="videotron-decision">Free mobile data?</button><button data-open="rdio-end">Rdio’s last day</button><button data-open="play-transfer">Moving playlists</button></div>
+<div class="quick"><button data-open="spotify-canada">Spotify in Canada</button><button data-open="mbone-concert">Live in 1993</button><button data-open="puretracks">Before iTunes in Canada</button><button data-open="videotron-decision">Free mobile data?</button><button data-open="rdio-end">Rdio’s last day</button><button data-open="play-transfer">Moving playlists</button><a href="#launch-gaps">US to Canada ↓</a></div>
 <div class="player"><div class="row"><div class="mono">Scrub through events</div><strong id="count" role="status">Loading…</strong></div><div class="transport"><button id="prev" aria-label="Previous milestone"><svg width="24" height="12" viewBox="0 0 24 12" aria-hidden="true"><path fill="currentColor" d="M0 6L12 0V12ZM12 6L24 0V12Z"/></svg></button><input type="range" id="scrub" min="0" max="1" aria-label="Timeline position"><button id="next" aria-label="Next milestone"><svg width="24" height="12" viewBox="0 0 24 12" aria-hidden="true"><path fill="currentColor" d="M24 6L12 0V12ZM12 6L0 0V12Z"/></svg></button></div><div class="row mono"><span id="start"></span><output for="scrub" id="selected"></output><span id="end"></span></div></div>
 <div class="desk"><article id="detail" tabindex="-1"></article>
 <div class="list"><div class="row"><strong id="matches"></strong><button id="csv">Export CSV</button></div><div id="items"></div></div></div>
+</section>
+<section id="launch-gaps" aria-labelledby="gap-heading">
+<div class="row">
+<div><div class="mono">US → Canada</div><h2 id="gap-heading">How long was the wait?</h2></div>
+<label>Order by<select id="gap-sort"><option value="longest">Longest wait</option><option value="canada">Canadian launch date</option><option value="shortest">Shortest wait</option></select></label>
+</div>
+<p class="sub">Days between selected US and Canadian releases. A striped tip shows the possible range when a source names only a month. Choose a date to see the original record.</p>
+<div id="gaps"></div>
+<p class="sub">This compares the same product or feature across borders. Catalogues and app versions could differ. Bars share a scale and sort by the minimum wait. Timeline filters leave this comparison unchanged.</p>
 </section>
 <section id="compare-box"><div class="row"><div><h2>Compare services</h2><p class="sub">All recorded milestones for the selected services, independent of filters above.</p></div></div>
 <div class="duo"><label>First service<select id="first"></select></label><label>Second service<select id="compare"></select></label></div>
@@ -59,7 +68,7 @@
 <!-- common-use-links -->
 <section class="methods" id="method">
 <h2>How to read the records</h2>
-<p>Each entry represents a music milestone. A market launch is local to the named market. Sales, retirements and transfer deadlines are separate events. A transaction alone cannot establish a shutdown. Filtered counts describe only this selection. Dates follow the source precision. This is a historical guide, with no current price or availability claims.</p>
+<p>Early records include the networks, players and formats behind streaming. Dates given only as a year or month appear first within that interval. A market launch is local to the named market. Sales, retirements and transfer deadlines are separate events. A transaction alone cannot establish a shutdown. Filtered counts describe only this selection. Dates follow the source precision. This is a historical guide, with no current price or availability claims.</p>
 <p>Reviewed <time id="reviewed">December 23, 2026</time>. Searches run locally in this tab. Only public record identifiers appear in share links. CoolCode counts page opens by tool. Opening a source takes you to its publisher.</p>
 <div class="related"><a href="./data/events.json">Download JSON</a><a href="https://coolcode.ca/charttimemachine/">Chart Time Machine ↗</a><a href="https://coolcode.ca/atlanticdial/">Atlantic Dial ↗</a><a href="https://coolcode.ca/internetgraveyard/">Internet Graveyard ↗</a><a href="https://coolcode.ca/brandtrail/">Brand Trail ↗</a></div>
 </section></main>

@@ -1,5 +1,5 @@
 import {$,node,json,readable,button,sources,options,csv,copy,selectRecord,trouble} from './ui.mjs'
-import {filter,chronology,unique,parallel} from './model.mjs'
+import {filter,chronology,unique,parallel,launchGaps} from './model.mjs'
 async function main(){
  const [data,settings]=await Promise.all([json('events'),json('settings')])
  const all=chronology(data),services=unique(all,'service')
@@ -36,6 +36,11 @@ async function main(){
     setupCompare()
     $('compare').focus({preventScroll:true});$('compare-box').scrollIntoView({block:'start'})
    }),button('Browse list ↓',()=>$('items').querySelector('[aria-current]')?.focus(),'back'))
+   if(gaps.some(g=>g.us===row||g.ca===row)){
+    const jump=node('a','Compare launch dates ↓')
+    jump.href='#launch-gaps'
+    actions.append(jump)
+   }
    detail.replaceChildren(info,node('h2',row.title),meta,node('p',row.detail),node('h3',row.sources.length>1?'Sources':'Source','mono'),sources(row),actions)
    selectRecord(row.id,go)
  }
@@ -89,6 +94,34 @@ async function main(){
    $('compare').value=before&&before!==$('first').value?before:$('first').value==='Spotify'?'Google Play Music':'Spotify'
    comparison()
  }
+ const gaps=launchGaps(all,settings.pairs)
+ function drawGaps(){
+   const order=$('gap-sort').value
+   const scale=Math.max(1,...gaps.map(g=>g.max))
+   const format=n=>n.toLocaleString('en-CA')
+   const sorted=[...gaps].sort((a,b)=>order==='canada'?a.ca.date.localeCompare(b.ca.date):
+     order==='longest'?b.min-a.min:a.min-b.min)
+   $('gaps').replaceChildren(...sorted.map(({label,us,ca,min,max})=>{
+     const entry=node('div',null,'gap')
+     const bar=node('span',null,'gap-bar')
+     bar.setAttribute('aria-hidden','true')
+     for(const amount of [min,max-min]){
+       const segment=node('span')
+       segment.style.width=100*amount/scale+'%'
+       bar.append(segment)
+     }
+     const dates=node('div',null,'dates')
+     for(const r of [us,ca]){
+       const b=button((r===us?'US':'Canada')+' · '+readable(r.date),()=>reset(r.id,true))
+       b.setAttribute('aria-label',label+', '+b.textContent)
+       dates.append(b)
+     }
+     entry.append(node('strong',label),bar,node('b',format(min)+(max===min?'':'–'+format(max))+' days'),dates)
+     return entry
+   }))
+ }
+ $('gap-sort').onchange=drawGaps
+ drawGaps()
  $('first').onchange=setupCompare
  $('compare').onchange=comparison
  $('reset').onclick=()=>reset(settings.opening)
@@ -107,5 +140,6 @@ async function main(){
  }
  window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#event=')||!location.hash)route()})
  route()
+ if(location.hash==='#launch-gaps')$('launch-gaps').scrollIntoView()
 }
 main().catch(err=>{trouble();console.error(err)})
