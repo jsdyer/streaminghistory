@@ -1,40 +1,111 @@
-import { cleanLines } from './model.mjs';
-const input = document.querySelector('#input');
-const output = document.querySelector('#output');
-const status = document.querySelector('#status');
-const copy = document.querySelector('#copy');
-function update() {
-  const result = cleanLines(input.value);
-  output.value = result.text;
-  status.textContent = result.count
-    ? `${result.count} unique ${result.count === 1 ? 'line' : 'lines'}. ${result.removed} ${result.removed === 1 ? 'duplicate' : 'duplicates'} removed.`
-    : 'Paste one item per line or restore the example.';
-  copy.disabled = result.count === 0;
+import {$,node,json,readable,button,sources,options,csv,copy,selectRecord,trouble} from './ui.mjs'
+import {filter,chronology,unique,parallel} from './model.mjs'
+async function main(){
+ const [data,settings]=await Promise.all([json('events'),json('settings')])
+ const all=chronology(data),services=unique(all,'service')
+ let rows=all,index=0
+ $('reviewed').textContent=readable(settings.reviewed)
+ $('range').textContent=all[0].date.slice(0,4)+' – '+all.at(-1).date.slice(0,4)
+ options('market',unique(all,'market'),'All scopes')
+ options('kind',unique(all,'kind'),'All types')
+ options('first',services)
+ const detail=$('detail')
+ function link(id){
+   history.replaceState(null,'',location.pathname+location.search+(id?'#event='+id:''))
+ }
+ function paint(i,go=false,notify=true){
+   index=i
+   const row=rows[i]
+   $('prev').disabled=!row||index===0
+   $('next').disabled=!row||index===rows.length-1
+   $('scrub').value=i
+   $('count').textContent=(row?i+1:0)+' of '+rows.length
+   $('selected').textContent=row?readable(row.date):'No matches'
+   $('scrub').setAttribute('aria-valuetext',row?readable(row.date)+' '+row.title:'No matches')
+   if(notify)link(row?.id)
+   if(!row){
+    detail.replaceChildren(node('h2','No matches'),node('p','Try a service name, change the scope or clear the filters.'),button('Show everything',()=>reset(settings.opening)))
+    return
+   }
+   const info=node('div',null,'row')
+   info.append(node('span',row.service,'name'),node('span',row.kind,'chip'))
+   const meta=node('div',readable(row.date)+'  ·  '+row.market,'dateline')
+   const actions=node('div',null,'actions')
+   actions.append(copy(),button('Compare '+row.service,()=>{
+    $('first').value=row.service
+    setupCompare()
+    $('compare').focus({preventScroll:true});$('compare-box').scrollIntoView({block:'start'})
+   }),button('Browse list ↓',()=>$('items').querySelector('[aria-current]')?.focus(),'back'))
+   detail.replaceChildren(info,node('h2',row.title),meta,node('p',row.detail),node('h3',row.sources.length>1?'Sources':'Source','mono'),sources(row),actions)
+   selectRecord(row.id,go)
+ }
+ function render(id,go=false,notify=true){
+   rows=filter(all,$('q').value,$('market').value,$('kind').value)
+   $('matches').textContent=rows.length+' milestone'+(rows.length===1?'':'s')
+   $('start').textContent=rows[0]?.date.slice(0,4)||''
+   $('end').textContent=rows.at(-1)?.date.slice(0,4)||''
+   $('scrub').max=Math.max(0,rows.length-1)
+   $('scrub').disabled=rows.length<2
+   $('csv').disabled=!rows.length
+   $('items').replaceChildren(...rows.map((r,i)=>{
+    const b=button(null,()=>paint(i,true))
+    b.dataset.id=r.id
+    b.append(node('small',readable(r.date)+' · '+r.service),node('span',r.title))
+    return b
+   }))
+   paint(Math.max(0,rows.findIndex(r=>r.id===id)),go,notify)
+ }
+ function reset(id,go=false,notify=true){
+   for(const f of ['q','market','kind'])$(f).value=''
+   render(id,go,notify)
+ }
+ function comparison(){
+   const first=$('first').value,second=$('compare').value,box=$('comparison')
+   box.replaceChildren()
+   if(!second){
+     box.append(node('p','Select a second service to line up their histories.'))
+     return
+   }
+   const heading=node('div',null,'pair names')
+   heading.append(node('strong',first),node('strong',second));box.append(heading)
+   for(const [year,cols] of parallel(all,first,second)){
+     const line=node('div',null,'pair')
+     for(const group of cols){
+       const cell=node('div')
+       for(const r of group){
+         const b=button(null,()=>reset(r.id,true))
+         b.append(node('small',readable(r.date)+' · '+r.market),node('span',r.title))
+         b.setAttribute('aria-label',r.service+', '+r.title+', '+readable(r.date))
+         cell.append(b)
+       }
+       line.append(cell)
+     }
+     box.append(node('h3',year,'mono year'),line)
+   }
+ }
+ function setupCompare(){
+   const before=$('compare').value
+   options('compare',services.filter(s=>s!==$('first').value),'Choose a service')
+   $('compare').value=before&&before!==$('first').value?before:$('first').value==='Spotify'?'Google Play Music':'Spotify'
+   comparison()
+ }
+ $('first').onchange=setupCompare
+ $('compare').onchange=comparison
+ $('reset').onclick=()=>reset(settings.opening)
+ $('prev').onclick=()=>paint(index-1)
+ $('next').onclick=()=>paint(index+1)
+ $('scrub').oninput=e=>paint(Number(e.target.value))
+ $('csv').onclick=()=>csv('music-history',rows,['id','date','service','market','kind','title','detail','sources'])
+ for(const f of ['q','market','kind'])$(f).oninput=()=>render(rows[index]?.id)
+ for(const b of document.querySelectorAll('[data-open]'))b.onclick=()=>reset(b.dataset.open,true)
+ function route(){
+   const target=new URLSearchParams(location.hash.slice(1)).get('event')
+   const initial=all.find(r=>r.id===target)||all.find(r=>r.id===settings.opening)||all[0]
+   reset(initial.id,Boolean(target),false)
+   $('first').value=initial.service
+   setupCompare()
+ }
+ window.addEventListener('hashchange',()=>{if(location.hash.startsWith('#event=')||!location.hash)route()})
+ route()
 }
-input.addEventListener('input', update);
-document.querySelector('#sample').addEventListener('click', () => {
-  input.value = input.defaultValue;
-  update();
-});
-document.querySelector('#clear').addEventListener('click', () => {
-  input.value = '';
-  update();
-  input.focus();
-});
-if (navigator.clipboard && window.isSecureContext) {
-  copy.hidden = false;
-  copy.disabled = true;
-  copy.addEventListener('click', async () => {
-    try {
-      await navigator.clipboard.writeText(output.value);
-      status.textContent = 'Result copied.';
-    } catch {
-      output.focus();
-      output.select();
-      status.textContent = 'Copy was unavailable. The result is selected so you can copy it manually.';
-    }
-  });
-}
-if (input.value) update();
-// Namespace future preference storage as coolcode:<tool-id>:<key>.
-// Do not persist pasted text or uploads by default.
+main().catch(err=>{trouble();console.error(err)})

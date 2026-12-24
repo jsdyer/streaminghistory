@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "streaminghistory",
+  "title": "Streaming History",
+  "description": "Rewind music streaming history. Compare services, see when they reached Canada and follow what happened to listeners’ libraries.",
+  "category": "media",
+  "tags": [
+    "music",
+    "streaming",
+    "history",
+    "Canada",
+    "Spotify",
+    "Apple Music",
+    "YouTube Music",
+    "playlists",
+    "subscriptions"
+  ],
+  "icon": "library-big",
+  "url": "/streaminghistory/",
+  "source": "https://github.com/jsdyer/streaminghistory",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Selected music service launches, acquisitions and transitions from dated company releases and public records. Each milestone identifies the market or deal it covers."
   }
 }

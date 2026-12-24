@@ -1,0 +1,580 @@
+[
+  {
+    "id": "napster-us",
+    "service": "Napster",
+    "date": "2003-10",
+    "market": "United States",
+    "kind": "Launch",
+    "title": "Napster sells subscriptions",
+    "detail": "Napster relaunched as a commercial music service. This date covers the paid service. The original file-sharing network came earlier.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1122787/000119312505023637/d10q.htm"
+    ]
+  },
+  {
+    "id": "napster-canada",
+    "service": "Napster",
+    "date": "2004-05",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Napster reaches Canada",
+    "detail": "Napster brought its paid service to Canada and the UK in the same month. Another launch under the same name followed in 2015.",
+    "sources": [
+      "https://www.sec.gov/Archives/edgar/data/1122787/000119312505023637/d10q.htm",
+      "https://www.newswire.ca/news-releases/napster-is-now-live-in-canada-539309551.html"
+    ]
+  },
+  {
+    "id": "itunes-canada",
+    "service": "iTunes Store",
+    "date": "2004-12-02",
+    "market": "Canada",
+    "kind": "Download store",
+    "title": "Apple sells single tracks for 99¢",
+    "detail": "The Canadian iTunes Music Store sold individual downloads at C$0.99. A decade later Apple would sell access to a whole catalogue.",
+    "sources": [
+      "https://www.apple.com/ca/newsroom/2004/12/02Apple-Launches-iTunes-Music-Store-in-Canada/"
+    ]
+  },
+  {
+    "id": "spotify-first",
+    "service": "Spotify",
+    "date": "2008-10",
+    "market": "Europe",
+    "kind": "Launch",
+    "title": "Spotify opens in six countries",
+    "detail": "Finland, France, Norway, Spain, Sweden and the UK made up the first group. Canada would wait nearly six years.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/",
+      "https://www.newswire.ca/news-releases/spotify-is-live-in-canada-515720111.html"
+    ]
+  },
+  {
+    "id": "spotify-mobile",
+    "service": "Spotify",
+    "date": "2009-09",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "Spotify goes mobile",
+    "detail": "A mobile app brought the existing streaming service to phones. Its American debut was still almost two years away.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/"
+    ]
+  },
+  {
+    "id": "hmv-digital",
+    "service": "HMV",
+    "date": "2009-11-04",
+    "market": "Canada",
+    "kind": "Download store",
+    "title": "A record shop sells digital tracks",
+    "detail": "HMV Canada announced its hmvdigital.ca download store in beta. A separate streaming subscription followed in 2012.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/entertainment-retail-giant-hmv-canada-launches-into-the-digital-world-musichow-you-want-it-538789711.html",
+      "https://www.newswire.ca/news-releases/hmv-canada-launches-the-vault-511319711.html"
+    ]
+  },
+  {
+    "id": "spotify-us",
+    "service": "Spotify",
+    "date": "2011-07",
+    "market": "United States",
+    "kind": "Launch",
+    "title": "Spotify reaches the US",
+    "detail": "The US launch came after the European debut. Listeners in Canada would get their own public launch in September 2014.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/",
+      "https://www.newswire.ca/news-releases/spotify-is-live-in-canada-515720111.html"
+    ]
+  },
+  {
+    "id": "cbc-launch",
+    "service": "CBC Music",
+    "date": "2012-02-13",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "CBC Music starts with 40 stations",
+    "detail": "CBC’s free online service paired music streams with live concerts and 14 communities organized by genre.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/cbc-launches-cbc-music---canadas-free-new-digital-music-service-509624101.html"
+    ]
+  },
+  {
+    "id": "deezer-canada",
+    "service": "Deezer",
+    "date": "2012-04-25",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Deezer announces its Canadian debut",
+    "detail": "Canada joined Australia and New Zealand in the launch announcement. Deezer promoted an on-demand library of 15 million tracks.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/deezer-launching-in-canada-australia-and-new-zealand-510086231.html"
+    ]
+  },
+  {
+    "id": "xbox-launch",
+    "service": "Xbox Music / Groove",
+    "date": "2012-10-26",
+    "market": "Multiple markets",
+    "kind": "Launch",
+    "title": "Windows 8 gets free music",
+    "detail": "Microsoft scheduled free Xbox Music streaming for Windows 8 and Windows RT PCs and tablets in 15 markets. The paid Music Pass had its own rollout.",
+    "sources": [
+      "https://news.microsoft.com/source/2012/10/15/introducing-xbox-music-the-ultimate-all-in-one-music-service-featuring-free-streaming-on-windows-8-and-windows-rt-tablets-and-pcs/"
+    ]
+  },
+  {
+    "id": "hmv-vault",
+    "service": "HMV",
+    "date": "2012-12-04",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "HMV opens The Vault",
+    "detail": "The Vault offered Canadian listeners a C$4.99 monthly computer plan. The C$9.99 plan added mobile listening.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/hmv-canada-launches-the-vault-511319711.html"
+    ]
+  },
+  {
+    "id": "rdio-cast",
+    "service": "Rdio",
+    "date": "2014-03-31",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "Rdio brings music to the TV",
+    "detail": "Google Chromecast support let subscribers send songs to the television and control playback from another device. Rdio advertised over 20 million tracks.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/rdios-digital-music-service-now-available-on-google-chromecast-514012341.html"
+    ]
+  },
+  {
+    "id": "play-canada",
+    "service": "Google Play Music",
+    "date": "2014-05-05",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Google brings a music locker to Canada",
+    "detail": "Google paired a subscription library of 25 million tracks with storage for up to 20,000 uploads from a listener’s own collection.",
+    "sources": [
+      "https://canada.googleblog.com/2014/05/music-to-our-ears-google-play-music.html"
+    ]
+  },
+  {
+    "id": "spotify-canada",
+    "service": "Spotify",
+    "date": "2014-09-30",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Spotify arrives in Canada",
+    "detail": "Canadians could listen on phones, tablets and computers. Their public launch came almost six years after Spotify opened in Europe and three years after its US debut.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/spotify-is-live-in-canada-515720111.html",
+      "https://newsroom.spotify.com/2024-11-14/canada-10-year-anniversary/",
+      "https://newsroom.spotify.com/spotify-timeline/"
+    ]
+  },
+  {
+    "id": "music-key",
+    "service": "YouTube Music",
+    "date": "2014-11-12",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "YouTube announces Music Key",
+    "detail": "The early subscription beta promised ad-free music, background play with the screen locked and offline listening.",
+    "sources": [
+      "https://blog.youtube/news-and-events/youtube-music-2014/"
+    ]
+  },
+  {
+    "id": "play-free-us",
+    "service": "Google Play Music",
+    "date": "2015-06-23",
+    "market": "United States",
+    "kind": "Feature",
+    "title": "Google’s free radio starts in the US",
+    "detail": "Ad-supported radio offered stations to match a mood or an activity. Canadian listeners got the free tier later that year.",
+    "sources": [
+      "https://blog.google/products-and-platforms/platforms/google-play/play-music-ad-supported-stations/",
+      "https://blog.google/intl/en-ca/products/android-chrome-more/music-for-everything-you-do-need-some/"
+    ]
+  },
+  {
+    "id": "apple-launch",
+    "service": "Apple Music",
+    "date": "2015-06-30",
+    "market": "Multiple markets",
+    "kind": "Launch",
+    "title": "Beats 1 goes on air",
+    "detail": "Apple Music launched in over 100 countries with a subscription catalogue and a live radio station broadcasting from three cities.",
+    "sources": [
+      "https://www.apple.com/ca/newsroom/2015/06/08Introducing-Apple-Music-All-The-Ways-You-Love-Music-All-in-One-Place-/"
+    ]
+  },
+  {
+    "id": "groove-name",
+    "service": "Xbox Music / Groove",
+    "date": "2015-07-06",
+    "market": "Multiple markets",
+    "kind": "Transition",
+    "title": "Xbox Music becomes Groove",
+    "detail": "Microsoft announced that a current Xbox Music Pass would become a Groove Music Pass automatically. Existing subscribers could carry on listening.",
+    "sources": [
+      "https://blogs.windows.com/windowsexperience/2015/07/06/updates-to-entertainment-in-windows-10/"
+    ]
+  },
+  {
+    "id": "videotron-launch",
+    "service": "Videotron",
+    "date": "2015-08-27",
+    "market": "Canada",
+    "kind": "Mobile data",
+    "title": "Some music skips the data meter",
+    "detail": "Videotron’s Unlimited Music excluded streams from selected services from qualifying mobile data allowances. Early partners included Spotify, Rdio, Stingray, Google Play Music and Deezer.",
+    "sources": [
+      "https://crtc.gc.ca/eng/archive/2017/2017-105.pdf#page=1",
+      "https://www.newswire.ca/fr/news-releases/agreement-with-leading-music-streaming-players---videotron-mobiles-new-unlimited-music-service-lets-customers-listen-to-music-without-using-data-523091451.html"
+    ]
+  },
+  {
+    "id": "napster-return",
+    "service": "Napster",
+    "date": "2015-11-02",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Another Napster launch in Canada",
+    "detail": "The new Canadian announcement advertised 35 million tracks, offline listening and apps in English and French. Two separate launch notices alone cannot establish continuous access since 2004.",
+    "sources": [
+      "https://www.newswire.ca/news-releases/napster-is-now-live-in-canada-539309551.html",
+      "https://www.sec.gov/Archives/edgar/data/1122787/000119312505023637/d10q.htm"
+    ]
+  },
+  {
+    "id": "youtube-us",
+    "service": "YouTube Music",
+    "date": "2015-11-12",
+    "market": "United States",
+    "kind": "Launch",
+    "title": "YouTube Music gets its own app",
+    "detail": "American listeners could install a separate music app on iOS and Android. Canada’s launch came in 2018.",
+    "sources": [
+      "https://blog.youtube/news-and-events/a-youtube-built-just-for-music/",
+      "https://blog.google/intl/en-ca/products/inside-youtube/youtube-music-and-youtube-premium_18/"
+    ]
+  },
+  {
+    "id": "play-free-ca",
+    "service": "Google Play Music",
+    "date": "2015-12-02",
+    "market": "Canada",
+    "kind": "Feature",
+    "title": "Free radio comes to Canada",
+    "detail": "Canadian listeners could pick ad-supported stations built around an activity, genre or mood. Google also announced the approaching retirement of Songza.",
+    "sources": [
+      "https://blog.google/intl/en-ca/products/android-chrome-more/music-for-everything-you-do-need-some/",
+      "https://globalnews.ca/news/2376343/google-to-retire-music-streaming-service-songza-as-of-jan-31/"
+    ]
+  },
+  {
+    "id": "spotify-year",
+    "service": "Spotify",
+    "date": "2015-12",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "A year of listening in review",
+    "detail": "Year in Music gave people a look back at what they had played. It grew into the annual listening recap called Wrapped.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/"
+    ]
+  },
+  {
+    "id": "rdio-end",
+    "service": "Rdio",
+    "date": "2015-12-22",
+    "market": "Multiple markets",
+    "kind": "Closure",
+    "title": "Rdio stops streaming",
+    "detail": "Pandora’s transaction notice records December 22 as the cutoff for Rdio’s service. The asset purchase was announced as complete the following day.",
+    "sources": [
+      "https://investor.siriusxm.com/sec-filings/all-sec-filings/content/0001104659-15-086419/a15-25418_1ex99d1.htm"
+    ]
+  },
+  {
+    "id": "rdio-sale",
+    "service": "Rdio",
+    "date": "2015-12-23",
+    "market": "Corporate",
+    "kind": "Acquisition",
+    "title": "Pandora buys Rdio technology",
+    "detail": "Pandora announced completion of a US$75 million asset deal, subject to adjustment. Technology and intellectual property changed hands. The announcement gave listeners no automatic account transfer.",
+    "sources": [
+      "https://investor.siriusxm.com/sec-filings/all-sec-filings/content/0001104659-15-086419/a15-25418_1ex99d1.htm"
+    ]
+  },
+  {
+    "id": "songza-end",
+    "service": "Songza",
+    "date": "2016-01-31",
+    "market": "Multiple markets",
+    "kind": "Closure",
+    "title": "Songza’s last scheduled day",
+    "detail": "Google set this cutoff after bringing Songza’s activity and mood recommendations into Google Play Music. The date comes from contemporary reporting on the retirement plan.",
+    "sources": [
+      "https://globalnews.ca/news/2376343/google-to-retire-music-streaming-service-songza-as-of-jan-31/"
+    ]
+  },
+  {
+    "id": "videotron-decision",
+    "service": "Videotron",
+    "date": "2017-04-20",
+    "market": "Canada",
+    "kind": "Mobile data",
+    "title": "The CRTC rules on Unlimited Music",
+    "detail": "The regulator found an undue preference for selected music services. Decision 2017-105 originally directed Videotron to comply by July 19. That deadline is distinct from the ruling date.",
+    "sources": [
+      "https://crtc.gc.ca/eng/archive/2017/2017-105.pdf#page=1",
+      "https://www.canada.ca/en/radio-television-telecommunications/news/2017/04/crtc_strengthensitscommitmenttonetneutralityconsumerchoiceandfre0.html"
+    ]
+  },
+  {
+    "id": "groove-move",
+    "service": "Xbox Music / Groove",
+    "date": "2017-10-02",
+    "market": "Multiple markets",
+    "kind": "Transition",
+    "title": "Groove offers a route to Spotify",
+    "detail": "Microsoft announced a transfer option for playlists and music collections, with rollout planned for the week of October 9. A listener had to sign in and choose to move.",
+    "sources": [
+      "https://blogs.windows.com/windows-insider/2017/10/02/microsoft-to-bring-spotify-to-groove-music-pass-customers/"
+    ]
+  },
+  {
+    "id": "prime-canada",
+    "service": "Amazon Music",
+    "date": "2017-11-15",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Music joins Prime in Canada",
+    "detail": "Amazon added on-demand access to more than a million songs for Canadian Prime members. The separate Music Unlimited subscription reached Canada the following year.",
+    "sources": [
+      "https://press.aboutamazon.com/2017/11/amazon-canada-launches-prime-music",
+      "https://press.aboutamazon.com/2018/9/amazon-music-expands-to-canada-with-launch-of-amazon-music-unlimited"
+    ]
+  },
+  {
+    "id": "groove-end",
+    "service": "Xbox Music / Groove",
+    "date": "2017-12-31",
+    "market": "Multiple markets",
+    "kind": "Closure",
+    "title": "Groove Music Pass reaches its cutoff",
+    "detail": "Microsoft set this as the last day for streaming through the pass and for store sales. The Groove app could still play owned files. The Spotify transfer window extended into January.",
+    "sources": [
+      "https://blogs.windows.com/windows-insider/2017/10/02/microsoft-to-bring-spotify-to-groove-music-pass-customers/"
+    ]
+  },
+  {
+    "id": "spotify-stock",
+    "service": "Spotify",
+    "date": "2018-04",
+    "market": "Corporate",
+    "kind": "Listing",
+    "title": "Spotify shares start trading",
+    "detail": "Spotify reached the New York Stock Exchange under the symbol SPOT. The company’s service had opened in Europe almost a decade earlier.",
+    "sources": [
+      "https://newsroom.spotify.com/spotify-timeline/"
+    ]
+  },
+  {
+    "id": "youtube-canada",
+    "service": "YouTube Music",
+    "date": "2018-06-18",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "YouTube Music opens in Canada",
+    "detail": "The service offered free listening with ads or an individual premium plan at C$9.99 a month. Existing Google Play Music subscribers received access at their current rate.",
+    "sources": [
+      "https://blog.google/intl/en-ca/products/inside-youtube/youtube-music-and-youtube-premium_18/"
+    ]
+  },
+  {
+    "id": "amazon-unlimited",
+    "service": "Amazon Music",
+    "date": "2018-09-26",
+    "market": "Canada",
+    "kind": "Launch",
+    "title": "Amazon adds Music Unlimited",
+    "detail": "Canada got a separately priced subscription with a larger catalogue. Prime members had already received a smaller music selection as part of their membership.",
+    "sources": [
+      "https://press.aboutamazon.com/2018/9/amazon-music-expands-to-canada-with-launch-of-amazon-music-unlimited",
+      "https://press.aboutamazon.com/2017/11/amazon-canada-launches-prime-music"
+    ]
+  },
+  {
+    "id": "pandora-deal",
+    "service": "Pandora",
+    "date": "2019-02-01",
+    "market": "Corporate",
+    "kind": "Acquisition",
+    "title": "SiriusXM closes the Pandora deal",
+    "detail": "The completed acquisition brought Pandora under SiriusXM. The transaction records a change of ownership and says nothing about a listening cutoff.",
+    "sources": [
+      "https://investor.siriusxm.com/news-events/press-releases/detail/1084/siriusxm-completes-acquisition-of-pandora"
+    ]
+  },
+  {
+    "id": "stingray-free",
+    "service": "Stingray Music",
+    "date": "2019-10-01",
+    "market": "Canada",
+    "kind": "Feature",
+    "title": "Stingray opens beyond TV subscribers",
+    "detail": "Canadians could use Stingray’s app for free without a TV subscription. At launch it also offered a paid monthly option for C$3.99, or C$0.99 for students.",
+    "sources": [
+      "https://corporate.stingray.com/products-and-services/top-rated-stingray-music-mobile-app-now-available-free/"
+    ]
+  },
+  {
+    "id": "play-transfer",
+    "service": "Google Play Music",
+    "date": "2020-08",
+    "market": "Multiple markets",
+    "kind": "Transition",
+    "title": "Google explains the library transfer",
+    "detail": "Google explained how listeners could move playlists, purchases and uploads to YouTube Music. The transfer window ran beyond the announced streaming cutoff, giving listeners until December to act.",
+    "sources": [
+      "https://blog.youtube/inside-youtube/youtube-music-will-replace-google-play-music-end-2020/"
+    ]
+  },
+  {
+    "id": "apple-radio",
+    "service": "Apple Music",
+    "date": "2020-08-18",
+    "market": "Multiple markets",
+    "kind": "Transition",
+    "title": "Beats 1 becomes Apple Music 1",
+    "detail": "The original station picked up a new name. Apple Music Hits and Apple Music Country joined it as two additional live stations.",
+    "sources": [
+      "https://www.apple.com/ca/newsroom/2020/08/apple-announces-apple-music-radio/"
+    ]
+  },
+  {
+    "id": "play-first-end",
+    "service": "Google Play Music",
+    "date": "2020-09",
+    "market": "Multiple markets",
+    "kind": "Closure",
+    "title": "The first two markets lose playback",
+    "detail": "Google’s published retirement schedule placed New Zealand and South Africa first. Library transfers to YouTube Music would remain available after streaming ended.",
+    "sources": [
+      "https://blog.youtube/inside-youtube/youtube-music-will-replace-google-play-music-end-2020/"
+    ]
+  },
+  {
+    "id": "play-end",
+    "service": "Google Play Music",
+    "date": "2020-10",
+    "market": "Multiple markets",
+    "kind": "Closure",
+    "title": "The rest of Play Music winds down",
+    "detail": "October was Google’s scheduled cutoff for streaming and app access in the remaining markets. Listeners still had time to take their data with them.",
+    "sources": [
+      "https://blog.youtube/inside-youtube/youtube-music-will-replace-google-play-music-end-2020/"
+    ]
+  },
+  {
+    "id": "apple-lossless",
+    "service": "Apple Music",
+    "date": "2021-05-17",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "Apple announces lossless audio",
+    "detail": "Apple said subscribers would get lossless audio and spatial audio with Dolby Atmos starting in June at no extra charge.",
+    "sources": [
+      "https://www.apple.com/ca/newsroom/2021/05/apple-music-announces-spatial-audio-and-lossless-audio/"
+    ]
+  },
+  {
+    "id": "amazon-shuffle",
+    "service": "Amazon Music",
+    "date": "2022-11-01",
+    "market": "United States",
+    "kind": "Feature",
+    "title": "Prime’s catalogue grows with a catch",
+    "detail": "Amazon’s US announcement expanded Prime listening from two million songs to 100 million. Shuffle play was central to how members could use that larger library.",
+    "sources": [
+      "https://press.aboutamazon.com/2022/11/amazon-music-expands-its-prime-benefit-now-with-a-full-catalog-of-music-and-the-most-top-podcasts-ad-free"
+    ]
+  },
+  {
+    "id": "spotify-dj",
+    "service": "Spotify",
+    "date": "2023-02-22",
+    "market": "Canada",
+    "kind": "Feature",
+    "title": "A DJ joins the listening queue",
+    "detail": "Spotify announced its English-language AI DJ beta for Premium subscribers in Canada and the United States. A synthesized voice introduced the music between selections.",
+    "sources": [
+      "https://newsroom.spotify.com/2023-02-22/spotify-debuts-a-new-ai-dj-right-in-your-pocket/"
+    ]
+  },
+  {
+    "id": "apple-classical",
+    "service": "Apple Music",
+    "date": "2023-03-28",
+    "market": "Multiple markets",
+    "kind": "Launch",
+    "title": "Classical music gets a separate app",
+    "detail": "Apple Music Classical launched with a search experience organized around composers, works and individual recordings.",
+    "sources": [
+      "https://www.apple.com/ca/newsroom/2023/03/apple-music-classical-is-here/"
+    ]
+  },
+  {
+    "id": "spotify-daylist",
+    "service": "Spotify",
+    "date": "2023-09-12",
+    "market": "Canada",
+    "kind": "Feature",
+    "title": "A playlist changes through the day",
+    "detail": "Spotify introduced daylist to free and paid listeners in Canada and five other markets. Its selections changed with the time of day and a user’s listening habits.",
+    "sources": [
+      "https://newsroom.spotify.com/2023-09-12/ever-changing-playlist-daylist-music-for-all-day/"
+    ]
+  },
+  {
+    "id": "spotify-lossless",
+    "service": "Spotify",
+    "date": "2025-09-10",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "Spotify announces lossless rollout",
+    "detail": "Spotify began rolling out lossless listening to Premium members. Device compatibility and rollout timing determined who could use it immediately.",
+    "sources": [
+      "https://newsroom.spotify.com/2025-09-10/lossless-listening-arrives-on-spotify-premium-with-a-richer-more-detailed-listening-experience/"
+    ]
+  },
+  {
+    "id": "spotify-video",
+    "service": "Spotify",
+    "date": "2025-12-09",
+    "market": "Canada",
+    "kind": "Feature",
+    "title": "Music videos join Spotify Premium",
+    "detail": "Spotify announced a limited music video beta in Canada and the US. Subscribers could switch to video on selected tracks.",
+    "sources": [
+      "https://newsroom.spotify.com/2025-12-09/music-videos-beta-premium-us-canada/"
+    ]
+  },
+  {
+    "id": "spotify-lyrics",
+    "service": "Spotify",
+    "date": "2026-02-04",
+    "market": "Multiple markets",
+    "kind": "Feature",
+    "title": "Lyric translations go worldwide",
+    "detail": "Spotify expanded access to translations for eligible songs worldwide. Availability still depended on the lyrics and language for each track.",
+    "sources": [
+      "https://newsroom.spotify.com/2026-02-04/lyric-translations-offline-previews/"
+    ]
+  }
+]
